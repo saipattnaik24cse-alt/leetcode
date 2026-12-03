@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -347,4 +348,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0733-flood-fill](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0733-flood-fill) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
