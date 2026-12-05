@@ -1,15 +1,10 @@
 
 class Solution:
-    def climbStairs(self, n: int) -> int:
-        if n <= 2:
-            return n
+    def climbStairs(self, n):
+        a, b = 1, 1
 
-        a = 1
-        b = 2
+        for i in range(n):
+            a, b = b, a + b
 
-        for i in range(3, n + 1):
-            c = a + b
-            a = b
-            b = c
+        return a
 
-        return b
