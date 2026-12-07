@@ -260,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0547-number-of-provinces](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0547-number-of-provinces) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -360,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0102-binary-tree-level-order-traversal) |
+| [0547-number-of-provinces](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0994-rotting-oranges) |
 ## Binary Tree
@@ -377,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0547-number-of-provinces](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0733-flood-fill) |
 ## Backtracking
 |  |
@@ -386,4 +389,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0078-subsets) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
