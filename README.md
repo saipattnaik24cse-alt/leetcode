@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0410-split-array-largest-sum](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0454-4sum-ii](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0454-4sum-ii) |
+| [0496-next-greater-element-i](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0643-maximum-average-subarray-i) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0454-4sum-ii](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0454-4sum-ii) |
+| [0496-next-greater-element-i](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0567-permutation-in-string) |
@@ -195,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0155-min-stack) |
 | [0394-decode-string](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0394-decode-string) |
+| [0496-next-greater-element-i](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0735-asteroid-collision) |
 | [2487-remove-nodes-from-linked-list](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/2487-remove-nodes-from-linked-list) |
@@ -202,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0042-trapping-rain-water) |
+| [0496-next-greater-element-i](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/0496-next-greater-element-i) |
 | [2487-remove-nodes-from-linked-list](https://github.com/saipattnaik24cse-alt/leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 ## Divide and Conquer
 |  |
